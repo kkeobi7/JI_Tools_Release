@@ -1,0 +1,6 @@
+﻿{
+    "version":  "1.6.2",
+    "releaseDate":  "2026-12-14",
+    "releaseNotes":  "1. 룸 → 에어리어 일괄 복사: 기존 룸 세퍼레이션 라인(Room Separation Line) 그대로 에어리어 경계선으로 복사하는 모드 추가 및 기본값 적용\n2. 업데이트 확인 창: GitHub 인터넷 서버(kkeobi7/JI_Tools_Release)와 사내 공용 폴더(X:\\...) 둘 다 지원 및 원클릭 경로 전환 기능 추가",
+    "downloadUrl":  "https://raw.githubusercontent.com/kkeobi7/JI_Tools_Release/main/JI_Tools_UpdatePackage.zip"
+}
