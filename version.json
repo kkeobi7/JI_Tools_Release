@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "1.9.2",
+    "version":  "1.9.3",
     "releaseDate":  "2026-12-15",
-    "releaseNotes":  "v1.9.2: 외부 업데이터 배치(.bat) 한글/BOM 깨짐 오류를 UTF-8 PowerShell 업데이터로 완전 교체 해결",
+    "releaseNotes":  "v1.9.3: 다른 Revit 애드인과 ClosedXML 버전(0.97 vs 0.100+) 충돌 시 발생하던 엑셀 내보내기 MissingMethodException(SetValue) 완전 해결",
     "downloadUrl":  "https://raw.githubusercontent.com/kkeobi7/JI_Tools_Release/main/JI_Tools_UpdatePackage.zip"
 }
