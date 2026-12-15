@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "1.9.3",
+    "version":  "1.9.4",
     "releaseDate":  "2026-12-15",
-    "releaseNotes":  "v1.9.3: 다른 Revit 애드인과 ClosedXML 버전(0.97 vs 0.100+) 충돌 시 발생하던 엑셀 내보내기 MissingMethodException(SetValue) 완전 해결",
-    "downloadUrl":  "https://raw.githubusercontent.com/kkeobi7/JI_Tools_Release/main/JI_Tools_UpdatePackage.zip"
+    "releaseNotes":  "v1.9.4: GitHub CDN/HTTP 캐시로 인해 구버전 ZIP이 내려받아지던 문제 방지(캐시 무효화 쿼리 적용) + ClosedXML 버전 호환 패치 포함",
+    "downloadUrl":  "https://raw.githubusercontent.com/kkeobi7/JI_Tools_Release/main/JI_Tools_UpdatePackage.zip?v=1.9.4\u0026b=20261215_144150"
 }
