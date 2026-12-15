@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "1.7.1",
-    "releaseDate":  "2026-12-14",
-    "releaseNotes":  "v1.7.1: 단열재 자동 작성 L자/T자 모서리 코너 자동 맞춤(한쪽 외측면 연장 + 맞닿는 쪽 내측면 단축) 업그레이드",
+    "version":  "1.9.1",
+    "releaseDate":  "2026-12-15",
+    "releaseNotes":  "v1.9.1: 룸 바닥·천장 자동 생성 시 링크/호스트 벽체 외측 L자 코너 결합부(코어 벽체 모서리 등) 작은 굴곡/턱 발생 완전 해결",
     "downloadUrl":  "https://raw.githubusercontent.com/kkeobi7/JI_Tools_Release/main/JI_Tools_UpdatePackage.zip"
 }
