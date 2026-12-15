@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "1.9.1",
+    "version":  "1.9.2",
     "releaseDate":  "2026-12-15",
-    "releaseNotes":  "v1.9.1: 룸 바닥·천장 자동 생성 시 링크/호스트 벽체 외측 L자 코너 결합부(코어 벽체 모서리 등) 작은 굴곡/턱 발생 완전 해결",
+    "releaseNotes":  "v1.9.2: 외부 업데이터 배치(.bat) 한글/BOM 깨짐 오류를 UTF-8 PowerShell 업데이터로 완전 교체 해결",
     "downloadUrl":  "https://raw.githubusercontent.com/kkeobi7/JI_Tools_Release/main/JI_Tools_UpdatePackage.zip"
 }
