@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "2.2.0",
+    "version":  "2.3.0",
     "releaseDate":  "2026-12-16",
-    "releaseNotes":  "CAD→패밀리 자동 생성기: 솔리드(돌출/혼합/회전/스윕/스윕혼합) + 보이드(돌출/혼합/회전/스윕) 전체 형상 엔진, 걸레세정대 프리셋 및 속이 파인 3D 보이드 미리보기 추가",
-    "downloadUrl":  "https://raw.githubusercontent.com/kkeobi7/JI_Tools_Release/main/JI_Tools_UpdatePackage.zip?v=2.2.0\u0026b=20261216_093748"
+    "releaseNotes":  "CAD→패밀리 자동 생성기: 3D 모델 패밀리 탭과 2D 주석/상세/태그/프로파일/도곽 전용 패밀리 탭 분리 및 실시간 2D 벡터 미리보기 추가",
+    "downloadUrl":  "https://raw.githubusercontent.com/kkeobi7/JI_Tools_Release/main/JI_Tools_UpdatePackage.zip?v=2.3.0\u0026b=20261216_165150"
 }
