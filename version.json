@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "1.9.4",
-    "releaseDate":  "2026-12-15",
-    "releaseNotes":  "v1.9.4: GitHub CDN/HTTP 캐시로 인해 구버전 ZIP이 내려받아지던 문제 방지(캐시 무효화 쿼리 적용) + ClosedXML 버전 호환 패치 포함",
-    "downloadUrl":  "https://raw.githubusercontent.com/kkeobi7/JI_Tools_Release/main/JI_Tools_UpdatePackage.zip?v=1.9.4\u0026b=20261215_144150"
+    "version":  "2.2.0",
+    "releaseDate":  "2026-12-16",
+    "releaseNotes":  "CAD→패밀리 자동 생성기: 솔리드(돌출/혼합/회전/스윕/스윕혼합) + 보이드(돌출/혼합/회전/스윕) 전체 형상 엔진, 걸레세정대 프리셋 및 속이 파인 3D 보이드 미리보기 추가",
+    "downloadUrl":  "https://raw.githubusercontent.com/kkeobi7/JI_Tools_Release/main/JI_Tools_UpdatePackage.zip?v=2.2.0\u0026b=20261216_093748"
 }
