@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "2.3.0",
-    "releaseDate":  "2026-12-16",
-    "releaseNotes":  "CAD→패밀리 자동 생성기: 3D 모델 패밀리 탭과 2D 주석/상세/태그/프로파일/도곽 전용 패밀리 탭 분리 및 실시간 2D 벡터 미리보기 추가",
-    "downloadUrl":  "https://raw.githubusercontent.com/kkeobi7/JI_Tools_Release/main/JI_Tools_UpdatePackage.zip?v=2.3.0\u0026b=20261216_165150"
+    "version":  "2.9.0",
+    "releaseDate":  "2026-12-24",
+    "releaseNotes":  "엑셀→재료 일괄 생성기 업그레이드: 엑셀 열을 Revit 공유 매개변수(.txt)로 원클릭 생성 및 Materials 카테고리 자동 바인딩 + 자동 매핑 기능 추가 (Material Takeoff 및 재료 태그 완벽 지원)",
+    "downloadUrl":  "https://raw.githubusercontent.com/kkeobi7/JI_Tools_Release/main/JI_Tools_UpdatePackage.zip?v=2.9.0\u0026b=20261224_095452"
 }
